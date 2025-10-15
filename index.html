@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="sv">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Min blogg</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header class="navbar">
+        <h1>Välkommen till min blogg</h1>
+        <p class="information">
+          Du har rätt att uttrycka dig fritt om vad som helst. Dela dina tankar
+          med andra utan skam. Här finns inga gränser för idéer eller känslor.
+          Alla människor är lika mycket värda, och ingen ras är överlägsen någon
+          annan. Rasism har ingen plats här. Visa respekt , det är allt.
+        </p>
+        <div id="welcomeMessage">Välkommen!</div>
+      </header>
+
+      <div class="logaaIn">
+        <h1>Logga in</h1>
+        <input id="Inloggning" type="text" placeholder="Användarnamn" />
+        <button id="LogginBtn">Logga in</button>
+        <button id="LogoutBtn">Logga ut</button>
+      </div>
+
+      <section id="creatSection" style="display: none;">
+        <h2>Skapa inlägg</h2>
+        <input id="Title" type="text" placeholder="Titel" />
+        <textarea id="content" placeholder="Skriv ditt inlägg här..."></textarea>
+        <button id="postBtn">Skapa inlägg</button>
+      </section>
+
+      <h4>Visa senaste inlägg</h4>
+      <div class="vissainlägg" id="postCantainer"></div>
+
+     
+      <div class="clear-container">
+        <button id="clearBtn">Rensa alla inlägg</button>
+      </div>
+
+      <footer></footer>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
